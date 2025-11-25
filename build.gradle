@@ -1,0 +1,17 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+repositories {
+    mavenCentral()
+}
+
+application {
+    // This defines the entry point of your application.
+    // If your file has a package, use 'package.name.SortedWordCount'
+    mainClass = 'SortedWordCount'
+}
+
+// Optional: If your code needs arguments (like a filename to read)
+// run with: gradle run --args="somefile.txt"
